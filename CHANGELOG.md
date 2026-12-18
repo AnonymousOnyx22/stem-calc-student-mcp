@@ -4,6 +4,8 @@
 
 - Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
+- round_sig_figs no longer returns float noise for some numbers, such as -120000.00000000001 for -123456 at 2 significant figures.
+
 - Added `ideal_gas_law`, which solves PV = nRT for the one value you leave out, with pressure in atm or kPa, volume in L and temperature in K.
 - Added `limiting_reagent`, which balances a reaction and finds the limiting reagent, the theoretical yield and the grams left over of each excess reactant.
 - Added `solution_math`, which solves molarity (M = mol/L) and dilution (M1V1 = M2V2) problems for the value you leave out.

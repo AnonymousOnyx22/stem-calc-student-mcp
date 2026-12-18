@@ -128,8 +128,8 @@ export function roundSigFigs(value: number, sig: number): number {
   if (sig <= 0) throw new Error("sig figs must be > 0");
   if (!Number.isFinite(value)) throw new Error("Pass a number to round.");
   if (value === 0) return 0;
-  const factor = Math.pow(10, sig - Math.floor(Math.log10(Math.abs(value))) - 1);
-  return Math.round(value * factor) / factor;
+  // toPrecision avoids float noise such as -120000.00000000001.
+  return Number(value.toPrecision(Math.min(sig, 100)));
 }
 
 // Stoichiometry helpers
