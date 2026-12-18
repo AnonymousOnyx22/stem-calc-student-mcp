@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.4
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - Added `ideal_gas_law`, which solves PV = nRT for the one value you leave out, with pressure in atm or kPa, volume in L and temperature in K.
 - Added `limiting_reagent`, which balances a reaction and finds the limiting reagent, the theoretical yield and the grams left over of each excess reactant.
