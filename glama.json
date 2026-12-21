@@ -9,7 +9,7 @@
     "source": "github"
   },
   "homepage": "https://github.com/AnonymousOnyx22/stem-calc-student-mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "maintainers": [
     "AnonymousOnyx22"
   ],
@@ -181,7 +181,7 @@
         "name": "empirical_formula",
         "arguments": {
           "composition": {
-            "C": 40.0,
+            "C": 40,
             "H": 6.7,
             "O": 53.3
           }
