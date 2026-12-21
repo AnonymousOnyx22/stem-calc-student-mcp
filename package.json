@@ -1,6 +1,6 @@
 {
   "name": "stem-calc-student-mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "STEM calculator MCP for chemistry and physics homework: molar mass, balancing equations, grams to moles, unit conversion, significant figures and empirical formulas. Works offline, no account.",
   "type": "module",
   "main": "build/src/index.js",
@@ -72,7 +72,14 @@
     "model context protocol",
     "offline",
     "student",
-    "education"
+    "education",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "claude-code",
+    "cursor",
+    "windsurf"
   ],
   "author": "AnonymousOnyx22",
   "license": "MIT",
@@ -80,7 +87,7 @@
     "type": "git",
     "url": "git+https://github.com/AnonymousOnyx22/stem-calc-student-mcp.git"
   },
-  "homepage": "https://github.com/AnonymousOnyx22/stem-calc-student-mcp#readme",
+  "homepage": "https://brightspacemcp.com/more-mcps/",
   "bugs": {
     "url": "https://github.com/AnonymousOnyx22/stem-calc-student-mcp/issues"
   },
